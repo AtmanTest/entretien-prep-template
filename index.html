@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entretien — Poste à recruter · fiche de préparation (modèle par défaut)</title>
+<meta name="description" content="Modèle par défaut d'une fiche de préparation d'entretien : déroulé, pitchs à réciter, questions/réponses, métier du client, examen blanc chronométré, répétition espacée et mode hors-ligne.">
+<meta name="author" content="Prénom Nom">
+<meta name="theme-color" content="#0c1d2b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style2.css">
+</head>
+<body>
+<a class="skip" href="#deroule">Aller au contenu</a>
+<div class="scrim" aria-hidden="true"></div>
+
+<div class="shell">
+  <aside class="side" aria-label="Navigation">
+    <div class="brand">
+      <div class="brand-mark">QA</div>
+      <div class="brand-txt">
+        <b>Société Exemple · Entretien</b>
+        <span>Poste à recruter</span>
+      </div>
+    </div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div style="font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)">Préparation</div>
+      <div class="prog-line"><i></i></div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;gap:.5rem">
+        <span class="pct" id="prog-pct">0 %</span>
+        <button class="reset" id="reset" type="button">réinitialiser</button>
+      </div>
+      <small id="prog-detail"></small>
+      <small style="margin-top:.6rem">Sauvegarde locale dans ce navigateur. Rien n'est envoyé.</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <button class="toggle" type="button" aria-label="Ouvrir le menu">☰ Sommaire</button>
+      <div class="topbar-title">Entretien — Poste à recruter</div>
+      <button class="print js-print" type="button">Imprimer / PDF</button>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Basculer thème clair / sombre" title="Thème clair / sombre">☾</button>
+    </div>
+
+    <!-- ============================ HERO ============================ -->
+    <header class="hero" id="apercu">
+      <div class="wrap">
+        <div class="eyebrow">Société Exemple · squad Exemple</div>
+        <h1 id="hero-title">Entretien <em>Poste à recruter</em><br>Société Exemple</h1>
+        <p class="lede">Modèle par défaut : un site de préparation d'entretien structuré en neuf sections — déroulé, fiche de poste décodée, pitchs à réciter, questions/réponses avec exemples vécus, questions à poser au client, métier du client, entraînement (flashcards en répétition espacée et examen blanc chronométré avec enregistrement vocal local). Les mentions <span class="todo">✎ à personnaliser</span> t'attendent en section 07 — ce sont tes souvenirs et tes chiffres. Remplace le contenu d'exemple par le vrai, puis valide avec <code>npm run validate</code>.</p>
+        <div class="hero-meta" id="hero-meta"></div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#deroule">Déroulé de l'entretien →</a>
+          <a class="btn btn-ghost" href="#entrainement">S'entraîner (flashcards · examen blanc)</a>
+          <a class="btn btn-ghost" href="#mes-infos">✎ Compléter mon dossier</a>
+          <button class="btn btn-ghost js-print" type="button">Imprimer / PDF</button>
+        </div>
+        <h3 class="sub" style="margin-top:2.4rem">Les six règles d'or</h3>
+        <div class="rules" id="rules"></div>
+      </div>
+    </header>
+
+    <!-- ============================ 01 DÉROULÉ ============================ -->
+    <section class="section" id="deroule">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">01</span>
+          <div><div class="eyebrow">Le film de l'entretien</div><h2>Déroulé : six étapes, un seul réflexe</h2></div>
+          <p class="lede">Pour chaque étape : le temps visé, ce que tu dis ou fais, ce qu'ils évaluent et les conseils de passage. Si l'entretien est court, garde l'étape 4 en version réduite : une seule mission, 3 minutes.</p>
+        </div>
+        <div class="timeline" id="steps"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 02 POSTE ============================ -->
+    <section class="section" id="poste">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">02</span>
+          <div><div class="eyebrow">La fiche de poste, décodée</div><h2>Ce qu'ils écrivent, ce qu'ils cherchent vraiment</h2></div>
+          <p class="lede">Chaque ligne de la fiche de poste est traduite en question d'entretien, puis reliée à une preuve de ton CV. Statut : <span class="status ok">Preuve acquise</span> <span class="status warn">À préparer</span> <span class="status gap">Manque assumé</span>.</p>
+        </div>
+
+        <div class="grid-3" id="fiche-head"></div>
+
+        <h3 class="sub">Les mots exacts de la fiche</h3>
+        <div class="hero-meta" id="fiche-quotes"></div>
+
+        <div class="card" style="margin-top:1.2rem">
+          <h4 class="mini">Ce que la fiche dit vraiment — et comment l'utiliser</h4>
+          <ul id="fiche-read"></ul>
+        </div>
+
+        <div id="mapping"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 03 PITCHS ============================ -->
+    <section class="section" id="pitchs">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">03</span>
+          <div><div class="eyebrow">Prêt à dire, à voix haute</div><h2>Pitchs à l'oral</h2></div>
+          <p class="lede">Ordre conseillé : présentation 1 minute, puis les missions dans l'ordre de proximité avec le poste (Mission A, puis Mission B, Mission C seulement si le temps le permet). Les phrases entre guillemets se récitent telles quelles ; les puces sont des points de passage.</p>
+        </div>
+        <div class="tabs" id="pitch-tabs" role="tablist"></div>
+        <div id="pitch-panels"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 04 Q&R ============================ -->
+    <section class="section" id="questions">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">04</span>
+          <div><div class="eyebrow">Questions fréquentes sur ce poste</div><h2>Questions / réponses</h2></div>
+          <p class="lede">Chaque question a une accroche de 20 secondes (la phrase à dire d'abord), les points à dérouler, ton exemple vécu et le piège à éviter. Filtre par thème ou cherche un mot clé.</p>
+        </div>
+        <div class="qa-tools">
+          <label class="search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="qa-search" type="search" placeholder="Rechercher : outil, plafond, méthode…" autocomplete="off">
+          </label>
+        </div>
+        <div class="tabs" id="qa-themes"></div>
+        <div class="count-line" id="qa-count"></div>
+        <div id="qa-list"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 05 POSER ============================ -->
+    <section class="section" id="poser">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">05</span>
+          <div><div class="eyebrow">Tu as la parole</div><h2>Tes questions au client</h2></div>
+          <p class="lede">Des questions classées par thème, avec ce que la réponse t'apprend. Coche celles que tu retiens : vise <b>cinq questions</b>, dont deux pour la conclusion.</p>
+        </div>
+        <div class="ask-grid" id="ask-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 06 MÉTIER DU CLIENT ============================ -->
+    <section class="section" id="metier">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">06</span>
+          <div><div class="eyebrow">Le métier du client · à vérifier la veille</div><h2>Métier du client — aide-mémoire</h2></div>
+          <p class="lede">Les offres, les chiffres clés et surtout les <b>règles de gestion à tester</b>. Les montants et taux changent : vérifie-les la veille sur la source officielle du client. Un chiffre faux est pire qu'un chiffre approximatif.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="mini">Le client en cinq points</h4>
+            <ul id="client-facts"></ul>
+          </div>
+          <div class="card">
+            <h4 class="mini">Si on te demande « vous connaissez nos offres ? »</h4>
+            <div class="speak" style="margin-top:.4rem">« Vous avez [offre 1], [offre 2] et [offre 3]. Pour un testeur, l'enjeu est sur les règles : [règle clé n°1], [règle clé n°2] et les cas limites. »</div>
+            <p class="note" style="margin-bottom:0">Dis-le avec tes mots et seulement les montants que tu as vérifiés la veille.</p>
+          </div>
+        </div>
+
+        <h3 class="sub">Les offres du client</h3>
+        <div class="prod-grid" id="products"></div>
+        <p class="note">Chiffres à vérifier la veille · sources : site officiel du client, documentation produit, rapport annuel. Ne cite que ce que tu as vérifié.</p>
+
+        <h3 class="sub">Les règles de gestion à tester (et à citer en entretien)</h3>
+        <div class="rules-test" id="regles-test"></div>
+
+        <h3 class="sub">Glossaire express</h3>
+        <dl class="gloss" id="glossaire"></dl>
+
+      </div>
+    </section>
+
+    <!-- ============================ 07 COMPLÈTE TON DOSSIER ============================ -->
+    <section class="section" id="mes-infos">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">07</span>
+          <div><div class="eyebrow">Six souvenirs, zéro invention</div><h2>Complète ton dossier</h2></div>
+          <p class="lede">Les mentions <span class="todo">✎ à personnaliser</span> des autres sections sont regroupées ici : un champ par info que toi seul connais. Ce que tu écris reste dans ce navigateur (localStorage) ; « Exporter mes réponses » te donne un JSON à graver dans les fichiers de données si tu veux les figer. Tant qu'un champ est vide, le <span class="todo">✎</span> reste visible sur le site : <b>on n'invente rien</b>.</p>
+        </div>
+        <div class="todos-head">
+          <div class="tstat" id="todos-progress"></div>
+          <button class="btn btn-secondary" id="todos-export" type="button">⬇ Exporter mes réponses (JSON)</button>
+        </div>
+        <div id="todos-list" class="todos-list"></div>
+      </div>
+    </section>
+
+    <!-- ============================ 08 ENTRAÎNEMENT ============================ -->
+    <section class="section" id="entrainement">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">08</span>
+          <div><div class="eyebrow">À voix haute, chronomètre en tête</div><h2>Mode entraînement</h2></div>
+          <p class="lede">Deux outils : des <b>flashcards en répétition espacée</b> — les cartes « à revoir » reviennent vite, les cartes « maîtrisées » s'éloignent — et un <b>examen blanc chronométré</b> : une accroche en 20 secondes, une question développée en 2 minutes, avec enregistrement vocal optionnel (jamais envoyé, tout reste local).</p>
+        </div>
+
+        <div class="tabs trainer-modes" id="trainer-modes" role="tablist">
+          <button class="tab" data-mode="cards" role="tab" aria-selected="true">Flashcards · répétition espacée</button>
+          <button class="tab" data-mode="exam" role="tab" aria-selected="false">Examen blanc chronométré</button>
+          <button class="tab" data-mode="audio" role="tab" aria-selected="false">🎧 Écouter · par cœur</button>
+        </div>
+
+        <div id="cards-panel">
+          <div class="trainer">
+            <div class="trainer-top">
+              <div>
+                <h3 style="font-size:1.15rem;font-family:var(--serif)">File de révision</h3>
+                <div class="tstat" id="t-progress"></div>
+              </div>
+              <div>
+                <label class="tstat" for="card-theme">Thème&nbsp;:</label>
+                <select id="card-theme" aria-label="Thème des cartes"></select>
+              </div>
+            </div>
+            <div id="flash" class="flash"></div>
+            <div class="trainer-actions">
+              <button class="btn btn-primary" id="t-reveal" type="button">Révéler la réponse <small style="opacity:.6;margin-left:.3rem">(Espace)</small></button>
+              <button class="btn btn-secondary mark-no" id="t-no" type="button">1 · À revoir</button>
+              <button class="btn btn-secondary mark-yes" id="t-yes" type="button">2 · Je maîtrise</button>
+              <button class="btn btn-ghost" id="t-next" type="button">Suivante →</button>
+            </div>
+            <div class="trainer-hint" id="leitner-stats"></div>
+            <div class="trainer-hint">Raccourcis (quand la section est visible) : Espace = révéler · → = suivante · 1 = à revoir · 2 = je maîtrise. Boîtes Leitner : plus une carte est « maîtrisée », plus elle revient tard.</div>
+          </div>
+        </div>
+
+        <div id="exam-panel" class="exam-panel" hidden>
+          <div class="trainer">
+            <div id="exam-setup">
+              <div class="exam-setup-grid">
+                <div>
+                  <h3 style="font-size:1.15rem;font-family:var(--serif);margin:0 0 .3rem">Paramètres de l'examen</h3>
+                  <ul class="exam-rules">
+                    <li>Questions tirées <b>au hasard</b> dans la sélection.</li>
+                    <li><b>20 secondes</b> pour débiter l'accroche (la première phrase), puis <b>2 minutes</b> pour dérouler — passe quand tu veux avec →.</li>
+                    <li>Note-toi <b>1 = à retravailler, 2 = acquis</b> après chaque réponse.</li>
+                    <li>Enregistrement vocal optionnel : micro local, audio stocké dans ce navigateur uniquement, jamais envoyé.</li>
+                  </ul>
+                </div>
+                <div class="exam-setup-opts">
+                  <div><label class="tstat" for="exam-theme">Thème :</label>
+                    <select id="exam-theme" aria-label="Thème de l'examen"></select></div>
+                  <div><label class="tstat" for="exam-count">Questions :</label>
+                    <select id="exam-count"><option>5</option><option selected>8</option><option>12</option></select></div>
+                  <div><label class="tstat" for="exam-mode">Chrono par question :</label>
+                    <select id="exam-mode"><option value="both" selected>20 s accroche + 2 min</option><option value="hook">20 s accroche seule</option><option value="full">2 min direct</option></select></div>
+                  <button class="btn btn-primary" id="exam-start" type="button">Démarrer l'examen blanc</button>
+                </div>
+              </div>
+              <div id="exam-history" class="exam-history"></div>
+            </div>
+
+            <div id="exam-run" hidden>
+              <div class="exam-top">
+                <div class="exam-counter" id="exam-counter">Question 1/8</div>
+                <div class="exam-timer" id="exam-timer" role="timer" aria-live="off">0:20</div>
+              </div>
+              <div class="exam-ring"><i id="exam-ring-fill"></i></div>
+              <div class="exam-q-theme" id="exam-q-theme"></div>
+              <div class="exam-q" id="exam-q"></div>
+              <div class="exam-hintline" id="exam-phase"></div>
+              <div class="exam-reveal" id="exam-reveal" hidden></div>
+              <div class="trainer-actions">
+                <button class="btn btn-primary" id="exam-next" type="button">→ Phase suivante</button>
+                <button class="btn btn-secondary mark-no" id="exam-no" type="button" hidden>1 · À retravailler</button>
+                <button class="btn btn-secondary mark-yes" id="exam-yes" type="button" hidden>2 · Acquis</button>
+                <button class="btn btn-ghost" id="exam-stop" type="button">Arrêter</button>
+              </div>
+              <div class="exam-mic">
+                <button class="btn btn-ghost" id="exam-mic" type="button" aria-pressed="false">🎙 Enregistrer ma réponse</button>
+                <span class="exam-mic-state" id="exam-mic-state"></span>
+                <audio id="exam-play" controls hidden></audio>
+              </div>
+              <div class="trainer-hint">Clavier : Espace = démarrer/phase suivante · 1 = à retravailler · 2 = acquis · Échap = arrêter.</div>
+            </div>
+
+            <div id="exam-result" hidden>
+              <h3 style="font-family:var(--serif);font-size:1.4rem" id="exam-score-title"></h3>
+              <p class="lede" id="exam-score-line"></p>
+              <div id="exam-score-list"></div>
+              <div class="trainer-actions">
+                <button class="btn btn-primary" id="exam-again" type="button">Recommencer</button>
+                <button class="btn btn-ghost" id="exam-back" type="button">← Paramètres</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="audio-panel" hidden>
+          <div style="border:1px solid var(--line);border-radius:16px;background:var(--card);padding:1.15rem 1.3rem">
+            <p class="note" style="margin-top:0">Lecture posée, générée par Kyutai TTS depuis <b>les textes exacts du site</b>. En tête : le <b>livre audio complet</b> — l'intégrale d'affilée ou un chapitre par chapitre, avec les annonces de sections : utilisable sans le site, dans la voiture ou aux toilettes. En dessous : les pistes à l'unité pour travailler groupe par groupe. Écoute, mets sur pause, répète à voix haute.</p>
+            <div id="audio-list" class="audio-list"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================ 09 CHECKLIST ============================ -->
+    <section class="section" id="checklist">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-num">09</span>
+          <div><div class="eyebrow">La veille et le jour J</div><h2>Checklist, pièges et mémo</h2></div>
+          <p class="lede">Coche au fur et à mesure. Les pièges sont classés du plus coûteux au moins grave. Le mémo tient en six lignes : c'est ce que tu relis dans le taxi.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h4 class="mini">La veille (J-1)</h4>
+            <div class="checks" id="chk-j1"></div>
+          </div>
+          <div class="card">
+            <h4 class="mini">Le jour J</h4>
+            <div class="checks" id="chk-jour"></div>
+          </div>
+        </div>
+
+        <h3 class="sub">Les pièges à éviter</h3>
+        <div class="card"><ul class="trap-list" id="pieges"></ul></div>
+
+        <h3 class="sub">Le mémo — six lignes, à relire dans le taxi</h3>
+        <div class="rules-test" id="memo"></div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <div class="wrap">
+        <div class="row">
+          <div>
+            <b style="color:var(--text)">Entretien — Poste à recruter</b><br>
+            Modèle par défaut : remplace le contenu d'exemple par la fiche de poste, le CV du candidat et les sources officielles du client, vérifiées la veille.
+          </div>
+          <div>
+            Progression stockée en local (<code>localStorage</code>).<br>
+            <span class="todo">Mentions à personnaliser</span> : tes chiffres, tes réussites, ton employeur.
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<script src="assets/d-meta.js"></script>
+<script src="assets/d-pitches.js"></script>
+<script src="assets/d-qa.js"></script>
+<script src="assets/d-metier.js"></script>
+<script src="assets/d-placeholders.js"></script>
+<script src="assets/app.js"></script>
+<script>
+  // Service worker : révision hors-ligne (désactivé en file://)
+  if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
+</script>
+</body>
+</html>

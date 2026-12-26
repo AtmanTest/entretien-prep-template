@@ -1,0 +1,24 @@
+{
+  "name": "entretien-prep-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modèle par défaut d'une fiche de préparation d'entretien (site statique sans build). Ce package ne sert qu'aux tests et à la génération audio : npm run validate, npm test.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node tests/site.test.mjs",
+    "pdf": "node scripts/make-pdf.mjs",
+    "audio:jobs": "node scripts/make-audio-jobs.mjs",
+    "audio:site": "node scripts/make-audio-site.mjs",
+    "audio:livre:jobs": "node scripts/make-audio-livre.mjs jobs",
+    "audio:livre:build": "node scripts/make-audio-livre.mjs build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AtmanTest/entretien-prep-template.git"
+  },
+  "homepage": "https://atmantest.github.io/entretien-prep-template/",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
